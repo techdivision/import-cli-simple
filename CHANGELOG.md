@@ -1,3 +1,9 @@
+# Version 5.3.1
+
+## Bugfixes
+
+* Remove leftovers of the former license and align source file headers with the declared license
+
 # Version 5.3.0
 
 ## Features
